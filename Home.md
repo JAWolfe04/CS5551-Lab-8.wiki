@@ -57,7 +57,11 @@ Finally, navigate to the cluster and click collections. It will then display the
 ![Book on MongoDB Atlas](https://github.com/JAWolfe04/CS5551-Lab-8/blob/master/Documentation/Book%20on%20Mongo.png)
 
 # Youtube Video
+Jonathan's Video  
 [![Video Demonstration](https://img.youtube.com/vi/rCUdjO49HiQ/0.jpg)](https://www.youtube.com/watch?v=rCUdjO49HiQ)
+
+Bill's Video  
+[![Video Demonstration](https://img.youtube.com/vi/yc1yXE9sFok/0.jpg)](https://www.youtube.com/watch?v=yc1yXE9sFok)
 
 # References
 No other references than the lecture ppt
